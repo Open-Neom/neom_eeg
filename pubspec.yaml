@@ -22,7 +22,7 @@ dependencies:
 
   neom_biofeedback: ^1.0.0
 
-  sint: ^2.3.0
+  sint: ^2.4.0
 
   flutter_blue_plus: ^2.3.15
 
